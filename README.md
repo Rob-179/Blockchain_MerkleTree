@@ -1,7 +1,3 @@
-I got my sha256 files/library from:
-
-https://github.com/B-Con/crypto-algorithms/blob/master/sha256.h
-
 Author: Robert Edwards
 Class: CSPB 2270 - Data Structures
 Instructor: Curry Guinn, CurryGuinnCSPB
